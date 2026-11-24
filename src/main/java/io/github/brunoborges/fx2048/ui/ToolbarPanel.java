@@ -64,6 +64,7 @@ public final class ToolbarPanel extends HBox {
         button.setOnAction(_ -> action.run());
         button.setFocusTraversable(false);
         button.setTooltip(new Tooltip(tooltip));
+        button.setAccessibleText(tooltip);
         return button;
     }
 
